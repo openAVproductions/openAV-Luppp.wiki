@@ -1,5 +1,5 @@
 p. General:
-*For Windows / React OS *
+*For Windows / React OS*
 Sorry, waf (the build system used by Luppp) does not support your platform.
 The Luppp code itself does, and when its (easily) possible to support Windows
 like platforms, I will do so.
