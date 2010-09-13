@@ -1,0 +1,34 @@
+p. General:
+*For Windows / React OS *
+Sorry, waf (the build system used by Luppp) does not support your platform.
+The Luppp code itself does, and when its (easily) possible to support Windows
+like platforms, I will do so.
+*For LINUX / MAC OS *
+To get luppp working on your computer, your going to need to "build" the software.
+This is *not hard*.  It does take a minute to get used to. Lets start:
+
+p. Downloading:
+Download the *.zip package* by "clicking here":http://github.com/harryhaaren/Luppp/archives/master
+Save this to any folder you like.
+
+p. Building
+Extract the contents of the .zip package. (Again, anywhere you like.)
+Enter the newly extracted folder.
+
+Open a command line. "cd" to the luppp directory, and type:
+*./waf configure*
+This should print some green text, and then bring you back to your prompt. >>~$
+
+Now type the following...:
+*./waf*
+This is going to take a minute, because the whole of the Luppp source code is compiled into
+binary code, (machine code). Give it time... or if you want, type *./waf -p* for a nice progress bar!
+
+ To run Luppp from where it is, stay in the terminal you have already, and just type:
+*./run.sh*
+This is a small script that starts a "backend" sampler for Luppp, which is going to play the samples,
+and do the magic that makes Luppp work. The other thing the script is going to do, is load the Luppp
+User Interface.
+
+Your Done! Installing is not nessisary (yet), and so you can best just run it from the current directory.
+For instructions on how to *use* Luppp, please consule the [[Manual]]
