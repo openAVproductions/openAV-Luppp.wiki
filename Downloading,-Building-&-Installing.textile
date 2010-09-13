@@ -30,5 +30,6 @@ This is a small script that starts a "backend" sampler for Luppp, which is going
 and do the magic that makes Luppp work. The other thing the script is going to do, is load the Luppp
 User Interface.
 
-Your Done! Installing is not nessisary (yet), and so you can best just run it from the current directory.
+p. Installing:
+No Need! Installing is not nessisary (yet), and so you can best just run it from the current directory.
 For instructions on how to *use* Luppp, please consule the [[Manual]]
