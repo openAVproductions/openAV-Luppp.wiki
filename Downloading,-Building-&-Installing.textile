@@ -3,7 +3,7 @@ p. General:
 Sorry, waf (the build system used by Luppp) does not support your platform.
 The Luppp code itself does, and when its (easily) possible to support Windows
 like platforms, I will do so.
-*For LINUX / MAC OS *
+*For LINUX / MAC OS*
 To get luppp working on your computer, your going to need to "build" the software.
 This is *not hard*.  It does take a minute to get used to. Lets start:
 
