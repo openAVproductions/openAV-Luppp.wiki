@@ -6,5 +6,5 @@ out there with no documentation because the developer can develop
 a new feature, or show users how to use an old one. Fair enough.
 
 This wiki is here to try and get both done. So here is the *basic* wiki for now.
-[[Downloading, Building & Installing]]
+"Downloading, Building & Installing":http://wiki.github.com/harryhaaren/Luppp/downloading-building-installing
 [[Manual]]
