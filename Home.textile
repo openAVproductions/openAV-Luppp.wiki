@@ -1,10 +1,10 @@
 Welcome to the Luppp wiki! 
 
 There's currently not much to discuss here, however I thought
-I'd try keep the documentation up to scratch. There's a lot of projects
-out there with no documentation because the developer can develop
-a new feature, or show users how to use an old one. Fair enough.
+I'd try keep the documentation up to scratch. I'd be very happy
+to accept additions / improvements to the Wiki. I prefer to code
+new cool features than document old ones, get in touch!
 
-This wiki is here to try and get both done. So here is the *basic* wiki for now.
+Very quick "howto" on getting Luppp to run:
 "Downloading, Building & Installing":http://wiki.github.com/harryhaaren/Luppp/downloading-building-installing
 [[Manual]]
