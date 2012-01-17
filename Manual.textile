@@ -1,6 +1,0 @@
-p.Introduction:
-This manual has been created to allow users easily use Luppp's features.
-Although Luppp has been designed with *ALL* features easily accesible,
-and in as logical a way as I think possible, documentation is never bad.
-
-[[Sampler]] -> Gives details on how to use the Sampler
