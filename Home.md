@@ -9,5 +9,5 @@ new cool features than document old ones, get in touch!
 "Downloading, Building & Installing":<br>
 http://wiki.github.com/harryhaaren/Luppp/downloading-building-installing
 
-## The manual: Its not complete, but hopefully provides an overview!<br>
-[[Manual]]
+## Details of the user interface:
+[[Interface-Overview]]
