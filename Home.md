@@ -11,3 +11,6 @@ http://wiki.github.com/harryhaaren/Luppp/downloading-building-installing
 
 ## Details of the user interface:
 [[Interface-Overview]]
+
+## Details on the files that provide info about each sample
+[[Config file spec]]
