@@ -4,7 +4,7 @@
 - ninja
 - ctlra
 - avtka
-- tcc
+- tcc 0.9.26 (not 0.9.27 at the moment)
 
 ## Building avtka
 Clone it:
