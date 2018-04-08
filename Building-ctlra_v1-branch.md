@@ -39,12 +39,13 @@ Go to Luppp directory, checkout `ctlra_v1` branch
 
 Build it:
 ```
-PKG_CONFIG_PATH=~/.local/lib/pkgconfig/ meson --prefix ~/.local build
-ninja -C build
+cd openAV-Luppp
+PKG_CONFIG_PATH=~/.local/lib/pkgconfig/ meson --prefix ~/.local gcc
+ninja -C gcc
 ```
 # Run Luppp
 
 ```
-cd /path/to/luppp/gcc
-$ LD_LIBRARY_PATH=~/.local/lib/ ../build/luppp
+cd gcc
+$ LD_LIBRARY_PATH=~/.local/lib/ ./luppp
 ```
