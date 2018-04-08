@@ -41,7 +41,6 @@ Build it:
 ```
 PKG_CONFIG_PATH=~/.local/lib/pkgconfig/ meson --prefix ~/.local build
 ninja -C build
-ninja -C build install
 ```
 # Run Luppp
 
