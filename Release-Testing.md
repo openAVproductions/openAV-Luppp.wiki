@@ -7,3 +7,4 @@ This is a list with stuff which needs to be tested for the next release. Try to 
 - all outputs have the right/expected signal
 - input volume slider (top right corner) controls volume of recorded clip
 - changing BPM after recording something shouldn't drive clips of out sync (pitch shifts while changing speed!)
+- fader/knob movements shouldnt result in any noise (even fast changes)
