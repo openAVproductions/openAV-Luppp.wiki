@@ -1,0 +1,9 @@
+This is a list with stuff which needs to be tested for the next release. Try to test as intensive as possible, every Bug can be reported on the usual channels.
+
+- Clear clip with midi (does midi learn work?)
+- special clip (with blue border) can be triggered by space key
+- right click on Tap allows to change BPM (broken numbers, chars; try to crash it ;)
+- changing NTRACKS and NSCENES in config.hxx on build time should compile and work (still looks wrong, but its working)
+- all outputs have the right/expected signal
+- input volume slider (top right corner) controls volume of recorded clip
+- changing BPM after recording something shouldn't drive clips of out sync (pitch shifts while changing speed!)
