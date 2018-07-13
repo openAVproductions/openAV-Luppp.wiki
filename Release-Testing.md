@@ -8,10 +8,14 @@ This is a list with stuff which needs to be tested for the next release. Try to 
 - changing NTRACKS and NSCENES in config.hxx on build time should compile and work (still looks wrong, but its working)
 - all outputs have the right/expected signal
   - tested by sub26nico (Send and Key to be done)
+  - tested by georgkrause
 - input volume slider (top right corner) controls volume of recorded clip
   - tested by sub26nico
   - tested by coderkun
 - changing BPM after recording something shouldn't drive clips of out sync (pitch shifts while changing speed!)
   - tested by sub26nico
+  - tested by georgkrause
 - fader/knob movements shouldnt result in any noise (even fast changes)
   - tested by sub26nico
+  - tested by coderkun
+  - tested by georgkrause
